@@ -1,5 +1,7 @@
 # Logboek Instagram-Reels (budgetweddingtips.nl)
 
+**Vanaf 14 dec 2026: tip-Reels** (make_tip_reel.py + tips/<slug>.json): hook + 3 tips uit de blog + volg-afsluiter, ~13 sec. Kolom 'Effect' = 'tip-reel'. Reden: de zoom-Reels kregen wel weergaven maar gemiddeld maar 1-5 sec kijktijd, 0 saves en geen nieuwe volgers.
+
 Bijgehouden door de wekelijkse taak "Wekelijks Instagram: 7 Reels automatisch maken en inplannen in Buffer".
 Nieuwe weken bovenaan. Gebruik dit om te zien welke pins/onderwerpen al als Reel gebruikt zijn,
 welk effect laatst is gebruikt (effectvolgorde: inzoomen, omhoog, uitzoomen, infaden, steeds doorlopend)

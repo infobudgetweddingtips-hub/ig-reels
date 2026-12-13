@@ -1,0 +1,14 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_39.png",
+  "label": "Getuige",
+  "hook": "Gevraagd als getuige? Dit moet je écht doen.",
+  "hook_sub": "3 dingen, en 1 ervan is wettelijk verplicht.",
+  "tips": [
+    {"t": "De akte tekenen. Meer is wettelijk niet nodig.", "s": "Je moet 18+ zijn en een kopie van je ID inleveren."},
+    {"t": "De ringen bewaren en op tijd overhandigen.", "s": "Plus vaak een kort woordje tijdens het diner."},
+    {"t": "Een noodkit meenemen.", "s": "Naaisetje, blarenpleisters en veiligheidsspelden. Samen nog geen €60."}
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "De complete noodkit-lijst staat in de blog. Link in bio.",
+  "muziek": "music/atlasaudio-wedding-636767.mp3"
+}
