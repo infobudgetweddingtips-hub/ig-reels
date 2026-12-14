@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-10-27_16.png",
+  "label": "Trouwringen",
+  "hook": "Mooie trouwringen hoeven niet duur te zijn.",
+  "hook_sub": "3 tips voordat je naar de juwelier gaat.",
+  "tips": [
+    {
+      "t": "Kies een eenvoudig design.",
+      "s": "Minder gravures en stenen, lagere prijs. Soms zelfs 1+1 gratis."
+    },
+    {
+      "t": "Kies zilver of zirkonia.",
+      "s": "Een goedkoop alternatief voor goud en diamant, met weinig verschil."
+    },
+    {
+      "t": "Bestel 6 tot 8 weken van tevoren.",
+      "s": "Graveren en maatwerk kosten tijd. Koop in de uitverkoop."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Meer tips over maat en winkels staan in de blog. Link in bio.",
+  "muziek": "music/nastelbom-wedding-wedding-music-636006.mp3"
+}

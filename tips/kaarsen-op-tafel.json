@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_69.png",
+  "label": "Tafeldecoratie",
+  "hook": "Kaarsen op tafel: 5 ideeën onder €100.",
+  "hook_sub": "Sfeer op elke tafel, voor weinig geld.",
+  "tips": [
+    {
+      "t": "LED waxinelichtjes, 24 voor €16,99.",
+      "s": "Handig als open vuur op de locatie niet mag."
+    },
+    {
+      "t": "32 ivoorkleurige dinerkaarsen voor €20,77.",
+      "s": "Minder dan 70 cent per kaars."
+    },
+    {
+      "t": "Drijfkaarsen in een vaas die je al hebt.",
+      "s": "20 witte drijfkaarsen kosten €8,99."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 5 ideeën en tips staan in de blog. Link in bio.",
+  "muziek": "music/the_mountain-wedding-522480.mp3"
+}

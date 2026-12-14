@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/approved/pin_2026-12-08_77.png",
+  "label": "DIY",
+  "hook": "Een welkomstbord kost al snel €50 of meer.",
+  "hook_sub": "Zo maak je het zelf van een plank van een paar euro.",
+  "tips": [
+    {
+      "t": "Schuur het hout tot het splintervrij is.",
+      "s": "Oude planken, pallets of houtresten werken prima."
+    },
+    {
+      "t": "Verf het met krijtbordverf, 2 lagen.",
+      "s": "Eén potje is genoeg voor meerdere borden."
+    },
+    {
+      "t": "Schrijf de tekst eerst uit op papier.",
+      "s": "Daarna met sjablonen of uit de hand. Lak het voor buiten."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle borden die je zo maakt staan in de blog. Link in bio.",
+  "muziek": "music/paulyudin-wedding-485932.mp3"
+}

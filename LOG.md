@@ -9,6 +9,13 @@ en welke muziek. Een thema (bijv. bruidstaart, trouwjurk, ringen, houten borden)
 
 | Datum | Pin (hook_nr) | Reel-bestand | Bloglink | Effect | Muziek |
 |---|---|---|---|---|---|
+| 2026-12-20 | 69 | kaarsen-op-tafel-tip.mp4 | /decoratie-tafeldecoratie/kaarsen-op-tafel-bruiloft | tip-reel | the_mountain-wedding-522480 |
+| 2026-12-19 | 81 | bruidskleding-budget-tip.mp4 | /bruidskleding/betaalbare-bruidskleding | tip-reel | atlasaudio-wedding-ceremony-632766 |
+| 2026-12-18 | 71 | enveloppendoos-tip.mp4 | /diy/enveloppendoos-bruiloft | tip-reel | paulyudin-wedding-wedding-music-574002 |
+| 2026-12-17 | 16 | trouwringen-kiezen-tip.mp4 | /trouwringen/budget-trouwringen-kiezen | tip-reel | nastelbom-wedding-wedding-music-636006 |
+| 2026-12-16 | 77 | houten-borden-tip.mp4 | /diy/houten-borden-bruiloft | tip-reel | paulyudin-wedding-485932 |
+| 2026-12-15 | 57 | bedankjes-diy-tip.mp4 | /diy/diy-bruiloft-bedankjes-4-ideen-die-jullie-zelf-maken | tip-reel | atlasaudio-wedding-636767 |
+| 2026-12-14 | 47 | wat-doet-een-getuige-tip.mp4 | /cadeaus-voor-getuigen/wat-doet-een-getuige | tip-reel | nastelbom-wedding-638573 |
 | 2026-12-13 | 42 | bruidsschoenen-42.mp4 | /bruidskleding/5x-bruidsschoenen-voor-jouw-perfecte-bruidsoutfit | omhoog | andriig-wedding-wedding-music-604061 |
 | 2026-12-12 | 64 | net-verloofd-64.mp4 | /diy/net-verloofd-bruiloft-plannen | inzoomen | the_mountain-wedding-522480 |
 | 2026-12-11 | 39 | cadeau-bruidsmeisje-39.mp4 | /cadeaus-voor-getuigen/5-cadeaus-onder-15-voor-je-getuige-of-bruidsmeisje | infaden | atlasaudio-wedding-ceremony-632766 |

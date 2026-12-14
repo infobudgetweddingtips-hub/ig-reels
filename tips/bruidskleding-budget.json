@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/approved/pin_2026-12-08_81.png",
+  "label": "Bruidskleding",
+  "hook": "Een complete bruidslook binnen budget.",
+  "hook_sub": "3 tips waarmee je flink bespaart.",
+  "tips": [
+    {
+      "t": "Zoek bij outlets en sample sales.",
+      "s": "Showroommodellen en oudere collecties met korting."
+    },
+    {
+      "t": "Overweeg tweedehands of huren.",
+      "s": "Veel jurken zijn maar één keer gedragen. Huren is meestal het goedkoopst."
+    },
+    {
+      "t": "Investeer in pasvorm en accessoires.",
+      "s": "Een goed passende, simpele jurk oogt meteen duurder."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Let ook op extra kosten. Alles in de blog, link in bio.",
+  "muziek": "music/atlasaudio-wedding-ceremony-632766.mp3"
+}

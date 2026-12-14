@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/approved/pin_2026-12-08_71.png",
+  "label": "DIY",
+  "hook": "Een enveloppendoos maak je zelf in een uur.",
+  "hook_sub": "Met een gewone kartonnen doos.",
+  "tips": [
+    {
+      "t": "Maak een gleuf in de bovenkant.",
+      "s": "Breed genoeg voor een standaard envelop van 11 bij 22 cm."
+    },
+    {
+      "t": "Bekleed de doos met wit inpakpapier.",
+      "s": "Netter, en het werkt beter met stiften en verf."
+    },
+    {
+      "t": "Versier met lint, stickers en stiften.",
+      "s": "Met jullie namen, de trouwdatum of 'kaarten welkom hier'."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Ook leuk om met kinderen te maken. Alles in de blog, link in bio.",
+  "muziek": "music/paulyudin-wedding-wedding-music-574002.mp3"
+}

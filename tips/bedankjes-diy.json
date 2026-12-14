@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/approved/pin_2026-11-30_57.png",
+  "label": "Bedankjes",
+  "hook": "Bedankjes voor je gasten? Maak ze zelf.",
+  "hook_sub": "3 ideeën die persoonlijk én goedkoop zijn.",
+  "tips": [
+    {
+      "t": "Zelfgemaakte jam in mini potjes.",
+      "s": "12 potjes van 40 ml met geruite deksels kosten €17,50."
+    },
+    {
+      "t": "Mini kaarsjes van sojawas.",
+      "s": "Met 1 kilo sojawas (€14,75) maak je een flinke reeks."
+    },
+    {
+      "t": "Snoep of amandelen in een jute zakje.",
+      "s": "30 jute zakjes met labels en touw kosten €9,99."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Het 4e idee en alle materialen staan in de blog. Link in bio.",
+  "muziek": "music/atlasaudio-wedding-636767.mp3"
+}

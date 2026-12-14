@@ -100,15 +100,17 @@ def main():
             dy = int(24 * (1 - ease(lt_ / 0.4)))
             layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
             col = lambda c: c + (int(255 * a),)
-            y = 1150 + dy
+            font = f_big if kind != "tip" else f_mid
+            tl = wrap(ld, titel, font, W - 160); sl = wrap(ld, sub, f_sub, W - 160) if sub else []
+            blok = 40 + (56 if kind == "tip" else 0) + len(tl) * int(font.size * 1.18) + 14 + len(sl) * 54
+            y = min(1150, 1590 - blok) + dy   # nooit over de bolletjes (y=1622)
             ld.rectangle((80, y, 140, y + 5), fill=col(acc)); y += 40
             if kind == "tip":
                 ld.text((80, y), f"TIP {k} VAN {n_tips}", font=f_num, fill=col(acc)); y += 56
-            font = f_big if kind != "tip" else f_mid
-            for line in wrap(ld, titel, font, W - 160):
+            for line in tl:
                 ld.text((80, y), line, font=font, fill=col(fg)); y += int(font.size * 1.18)
             y += 14
-            for line in wrap(ld, sub, f_sub, W - 160):
+            for line in sl:
                 ld.text((80, y), line, font=f_sub, fill=col(sub_c)); y += 54
             fr.paste(layer, (0, 0), layer)
             d = ImageDraw.Draw(fr)
