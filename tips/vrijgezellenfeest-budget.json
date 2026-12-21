@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_92.png",
+  "label": "Vrijgezellen",
+  "hook": "Vrijgezellenfeest op budget? Zo doe je dat.",
+  "hook_sub": "Vanaf ongeveer €3,50 per persoon.",
+  "tips": [
+    {
+      "t": "Een versierpakket van 73 stuks: €29,95.",
+      "s": "Ballonnen met lijmpuntjes, dus geen helium nodig."
+    },
+    {
+      "t": "Team Bride sjerp voor €4,49 per stuk.",
+      "s": "Vanaf drie stuks betaal je €4,25 per sjerp."
+    },
+    {
+      "t": "Spreek vooraf een bedrag per persoon af.",
+      "s": "Inclusief eten, drinken en vervoer."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Plus 6 activiteiten in de blog. Link in bio.",
+  "muziek": "music/atlasaudio-wedding-636767.mp3"
+}

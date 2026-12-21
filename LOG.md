@@ -9,12 +9,12 @@ en welke muziek. Een thema (bijv. bruidstaart, trouwjurk, ringen, houten borden)
 
 | Datum | Pin (hook_nr) | Reel-bestand | Bloglink | Effect | Muziek |
 |---|---|---|---|---|---|
-| 2026-12-27 | 85 | bedankje-ouders-tip.mp4 | /cadeaugidsen/bedankje-ouders-bruiloft | tip-reel | atlasaudio-wedding-ceremony-632766 |
-| 2026-12-26 | 59 | decoratie-buiten-tip.mp4 | /decoratie-tips/bruiloft-decoratie-buiten | tip-reel | paulyudin-wedding-wedding-music-574002 |
+| 2026-12-27 | 95 | cadeau-bruid-trouwdag-tip.mp4 | /cadeaus-voor-de-bruid/cadeau-bruid-trouwdag | tip-reel | atlasaudio-wedding-ceremony-632766 |
+| 2026-12-26 | 94 | cadeau-bruidspaar-tip.mp4 | /cadeaugidsen/cadeau-voor-het-bruidspaar | tip-reel | paulyudin-wedding-wedding-music-574002 |
 | 2026-12-25 | 96 | save-the-date-zelf-maken-tip.mp4 | /diy/save-the-date-zelf-maken | tip-reel | nastelbom-wedding-wedding-music-636006 |
-| 2026-12-24 | 94 | cadeau-bruidspaar-tip.mp4 | /cadeaugidsen/cadeau-voor-het-bruidspaar | tip-reel | paulyudin-wedding-485932 |
-| 2026-12-23 | 43 | bruidslingerie-tip.mp4 | /bruidskleding/bruidslingerie-dit-ondergoed-draag-je-onder-je-trouwjurk | tip-reel | atlasaudio-wedding-636767 |
-| 2026-12-22 | 95 | cadeau-bruid-trouwdag-tip.mp4 | /cadeaus-voor-de-bruid/cadeau-bruid-trouwdag | tip-reel | nastelbom-wedding-638573 |
+| 2026-12-24 | 86 | persoonlijk-huwelijkscadeau-tip.mp4 | /cadeaugidsen/persoonlijk-huwelijkscadeau | tip-reel | paulyudin-wedding-485932 |
+| 2026-12-23 | 92 | vrijgezellenfeest-budget-tip.mp4 | /vrijgezellenfeest/vrijgezellenfeest-vrouwen-budget | tip-reel | atlasaudio-wedding-636767 |
+| 2026-12-22 | 87 | valentijnscadeau-bruid-tip.mp4 | /cadeaus-voor-de-bruid/valentijnscadeau-aanstaande-bruid | tip-reel | nastelbom-wedding-638573 |
 | 2026-12-21 | 84 | verlovingscadeau-vriendin-tip.mp4 | /cadeaus-voor-de-bruid/verlovingscadeau-vriendin | tip-reel | andriig-wedding-wedding-music-604061 |
 | 2026-12-20 | 69 | kaarsen-op-tafel-tip.mp4 | /decoratie-tafeldecoratie/kaarsen-op-tafel-bruiloft | tip-reel | the_mountain-wedding-522480 |
 | 2026-12-19 | 81 | bruidskleding-budget-tip.mp4 | /bruidskleding/betaalbare-bruidskleding | tip-reel | atlasaudio-wedding-ceremony-632766 |

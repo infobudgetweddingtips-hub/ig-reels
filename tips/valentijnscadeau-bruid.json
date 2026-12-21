@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_87.png",
+  "label": "Valentijn",
+  "hook": "Valentijnscadeau voor je aanstaande bruid?",
+  "hook_sub": "5 ideeën, allemaal onder €30.",
+  "tips": [
+    {
+      "t": "Een rode long life roos voor €27,95.",
+      "s": "Blijft maanden tot jaren mooi zonder water."
+    },
+    {
+      "t": "Een hartjesketting met gravure: €29,99.",
+      "s": "Bijvoorbeeld met de datum van het aanzoek of de trouwdag."
+    },
+    {
+      "t": "Bestel op tijd.",
+      "s": "Rond 14 februari duurt gepersonaliseerd vaak langer."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 5 ideeën staan in de blog. Link in bio.",
+  "muziek": "music/nastelbom-wedding-638573.mp3"
+}

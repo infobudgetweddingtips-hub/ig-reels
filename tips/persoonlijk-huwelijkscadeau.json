@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_86.png",
+  "label": "Cadeau",
+  "hook": "Een persoonlijk huwelijkscadeau onder €40?",
+  "hook_sub": "5 originele ideeën voor het bruidspaar.",
+  "tips": [
+    {
+      "t": "Kraskaarten vol date ideeën: €15,99.",
+      "s": "Voor hun eerste getrouwde jaar."
+    },
+    {
+      "t": "Een fotoboek met hun verhaal, vanaf €29,99.",
+      "s": "Vraag vrienden en familie om foto's en een boodschap."
+    },
+    {
+      "t": "Graveren kost een paar werkdagen.",
+      "s": "Bestel dus op tijd."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 5 ideeën staan in de blog. Link in bio.",
+  "muziek": "music/paulyudin-wedding-485932.mp3"
+}
