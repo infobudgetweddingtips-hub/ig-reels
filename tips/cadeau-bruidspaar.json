@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/approved/pin_0000-voorrang_94.png",
+  "label": "Cadeau",
+  "hook": "Cadeau voor het bruidspaar onder €30?",
+  "hook_sub": "4 ideeën die ze echt gaan gebruiken.",
+  "tips": [
+    {
+      "t": "Mr en Mrs mokken voor €19,99.",
+      "s": "Set van twee in een cadeaudoos met kaartje."
+    },
+    {
+      "t": "Geld in een fotolijst voor €11,49.",
+      "s": "Na de bruiloft komt er hun trouwfoto in."
+    },
+    {
+      "t": "Schrijf er een kaart met de hand bij.",
+      "s": "Een klein cadeau met lieve woorden blijft vaak het langst hangen."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 4 cadeaus staan in de blog. Link in bio.",
+  "muziek": "music/paulyudin-wedding-485932.mp3"
+}

@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_84.png",
+  "label": "Verloving",
+  "hook": "Vriendin verloofd? 4 cadeaus onder €30.",
+  "hook_sub": "Het gebaar telt, niet het prijskaartje.",
+  "tips": [
+    {
+      "t": "Een witte eeuwige roos voor €14,95.",
+      "s": "Heeft geen water nodig en blijft maanden tot jaren mooi."
+    },
+    {
+      "t": "Een invulboek om de bruiloft te plannen.",
+      "s": "256 pagina's voor budget, gastenlijst en afspraken: €21,99."
+    },
+    {
+      "t": "Gegraveerde champagneglazen voor €29,99.",
+      "s": "Met hun namen en de datum van het aanzoek."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 4 cadeaus en tips staan in de blog. Link in bio.",
+  "muziek": "music/andriig-wedding-wedding-music-604061.mp3"
+}

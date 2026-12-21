@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_43.png",
+  "label": "Lingerie",
+  "hook": "Welke bh past onder je trouwjurk?",
+  "hook_sub": "Goede bruidslingerie hoeft niet duur te zijn.",
+  "tips": [
+    {
+      "t": "Een plak bh vanaf €6,88.",
+      "s": "Herbruikbaar en op maat te knippen."
+    },
+    {
+      "t": "Kies pas na het passen van je jurk.",
+      "s": "Niet zuiver wit? Neem een huidkleurige of ivoren tint."
+    },
+    {
+      "t": "Draag hem vooraf een hele dag.",
+      "s": "Zo weet je zeker dat hij comfortabel zit."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 5 opties staan in de blog. Link in bio.",
+  "muziek": "music/atlasaudio-wedding-636767.mp3"
+}

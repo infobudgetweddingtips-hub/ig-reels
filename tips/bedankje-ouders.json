@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_85.png",
+  "label": "Ouders",
+  "hook": "Je ouders bedanken na de bruiloft?",
+  "hook_sub": "3 cadeaus, allemaal onder €25.",
+  "tips": [
+    {
+      "t": "Een fototegel met jullie trouwfoto: €17,99.",
+      "s": "Met houten standaard, voor op de kast of vensterbank."
+    },
+    {
+      "t": "Zeven roze rozen aan huis voor €24,95.",
+      "s": "Laat ze bezorgen op de dag na de bruiloft."
+    },
+    {
+      "t": "Noem in je kaart één concreet moment.",
+      "s": "Zoals de speech van je vader of de hulp bij het versieren."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 3 cadeaus staan in de blog. Link in bio.",
+  "muziek": "music/atlasaudio-wedding-ceremony-632766.mp3"
+}
