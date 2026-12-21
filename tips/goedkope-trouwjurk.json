@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_40.png",
+  "label": "Trouwjurk",
+  "hook": "Een trouwjurk kost al snel €1.500.",
+  "hook_sub": "Zo vind je er een voor veel minder.",
+  "tips": [
+    {
+      "t": "Shop in januari of juli.",
+      "s": "Dan zijn de kortingen bij outlets het grootst."
+    },
+    {
+      "t": "Overweeg tweedehands.",
+      "s": "Je bespaart vaak de helft of meer."
+    },
+    {
+      "t": "Reken vermaakkosten mee.",
+      "s": "Zoom, taille of rits: €30 tot €80."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 10 tips staan in de blog. Link in bio.",
+  "muziek": "music/paulyudin-wedding-wedding-music-574002.mp3"
+}

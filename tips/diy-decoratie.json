@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_27.png",
+  "label": "DIY",
+  "hook": "Bruiloft decoratie zelf maken?",
+  "hook_sub": "Dat scheelt al snel €500 of meer.",
+  "tips": [
+    {
+      "t": "Kies eerst een kleurenpalet en stijl.",
+      "s": "En houd het simpel: minder is meer."
+    },
+    {
+      "t": "Kunstbloemen in plaats van vers.",
+      "s": "Goedkoper, en ze verwelken niet."
+    },
+    {
+      "t": "Vraag of open vuur mag.",
+      "s": "Veel zalen staan alleen LED-kaarsen toe."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 8 ideeën staan in de blog. Link in bio.",
+  "muziek": "music/atlasaudio-wedding-ceremony-632766.mp3"
+}

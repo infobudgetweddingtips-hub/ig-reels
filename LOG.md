@@ -9,9 +9,9 @@ en welke muziek. Een thema (bijv. bruidstaart, trouwjurk, ringen, houten borden)
 
 | Datum | Pin (hook_nr) | Reel-bestand | Bloglink | Effect | Muziek |
 |---|---|---|---|---|---|
-| 2026-12-27 | 95 | cadeau-bruid-trouwdag-tip.mp4 | /cadeaus-voor-de-bruid/cadeau-bruid-trouwdag | tip-reel | atlasaudio-wedding-ceremony-632766 |
-| 2026-12-26 | 94 | cadeau-bruidspaar-tip.mp4 | /cadeaugidsen/cadeau-voor-het-bruidspaar | tip-reel | paulyudin-wedding-wedding-music-574002 |
-| 2026-12-25 | 96 | save-the-date-zelf-maken-tip.mp4 | /diy/save-the-date-zelf-maken | tip-reel | nastelbom-wedding-wedding-music-636006 |
+| 2026-12-27 | 27 | diy-decoratie-tip.mp4 | /decoratie-tips/diy-bruiloft-decoratie | tip-reel | atlasaudio-wedding-ceremony-632766 |
+| 2026-12-26 | 40 | goedkope-trouwjurk-tip.mp4 | /bruidskleding/goedkope-trouwjurk-tips | tip-reel | paulyudin-wedding-wedding-music-574002 |
+| 2026-12-25 | 38 | goedkope-trouwringen-tip.mp4 | /trouwringen/goedkope-trouwringen-tips | tip-reel | nastelbom-wedding-wedding-music-636006 |
 | 2026-12-24 | 86 | persoonlijk-huwelijkscadeau-tip.mp4 | /cadeaugidsen/persoonlijk-huwelijkscadeau | tip-reel | paulyudin-wedding-485932 |
 | 2026-12-23 | 92 | vrijgezellenfeest-budget-tip.mp4 | /vrijgezellenfeest/vrijgezellenfeest-vrouwen-budget | tip-reel | atlasaudio-wedding-636767 |
 | 2026-12-22 | 87 | valentijnscadeau-bruid-tip.mp4 | /cadeaus-voor-de-bruid/valentijnscadeau-aanstaande-bruid | tip-reel | nastelbom-wedding-638573 |

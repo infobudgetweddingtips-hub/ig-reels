@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_38.png",
+  "label": "Trouwringen",
+  "hook": "Goedkope trouwringen die er duur uitzien?",
+  "hook_sub": "5 tips om flink te besparen.",
+  "tips": [
+    {
+      "t": "Kies zilver, titanium of edelstaal.",
+      "s": "Betaalbare alternatieven voor goud."
+    },
+    {
+      "t": "Kijk naar tweedehands of vintage.",
+      "s": "Op Marktplaats, of een erfstuk uit de familie."
+    },
+    {
+      "t": "Bestel 6 tot 8 weken van tevoren.",
+      "s": "Let op acties als twee voor de prijs van één."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip voor jullie bruiloft.",
+  "eind_sub": "Alle 5 tips staan in de blog. Link in bio.",
+  "muziek": "music/nastelbom-wedding-wedding-music-636006.mp3"
+}
