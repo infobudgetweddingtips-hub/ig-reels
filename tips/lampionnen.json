@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_99.png",
+  "label": "Lampionnen",
+  "hook": "Lampionnen: veel sfeer, weinig geld.",
+  "hook_sub": "Vanaf 43 cent per lichtje.",
+  "tips": [
+    {
+      "t": "Lichtzakjes langs het pad.",
+      "s": "30 stuks voor €12,95."
+    },
+    {
+      "t": "Een snoer op zonne-energie.",
+      "s": "€15,99, gaat vanzelf aan."
+    },
+    {
+      "t": "Gebruik altijd LED-lampjes.",
+      "s": "Papier vat snel vlam."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip.",
+  "eind_sub": "Alle 5 ideeën: link in bio.",
+  "muziek": "music/paulyudin-wedding-wedding-music-574002.mp3"
+}

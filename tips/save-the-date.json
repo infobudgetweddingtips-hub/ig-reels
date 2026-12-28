@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_96.png",
+  "label": "Save the date",
+  "hook": "Save the dates voor 28 cent per stuk.",
+  "hook_sub": "Zelf geprint op magneetpapier.",
+  "tips": [
+    {
+      "t": "Print ze op magneetpapier.",
+      "s": "10 vel is zo'n 100 magneten, €27,99."
+    },
+    {
+      "t": "Verstuur 6 tot 8 maanden vooraf.",
+      "s": "Trouwen in het buitenland? Minstens 9."
+    },
+    {
+      "t": "Reken de postzegels mee.",
+      "s": "Die kosten vaak meer dan de kaart."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip.",
+  "eind_sub": "Alle 5 ideeën: link in bio.",
+  "muziek": "music/nastelbom-wedding-638573.mp3"
+}

@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_0000-voorrang_67.png",
+  "label": "Net verloofd",
+  "hook": "Net verloofd? Boek nog niets.",
+  "hook_sub": "Doe eerst deze 3 dingen.",
+  "tips": [
+    {
+      "t": "Spreek een budget af.",
+      "s": "Kijk daarna pas wat erbij past."
+    },
+    {
+      "t": "Maak een eerste gastenlijst.",
+      "s": "Dat is jullie grootste kostenpost."
+    },
+    {
+      "t": "Kies een slimme datum.",
+      "s": "Doordeweeks scheelt honderden euro's."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip.",
+  "eind_sub": "Alle 7 stappen: link in bio.",
+  "muziek": "music/paulyudin-wedding-485932.mp3"
+}

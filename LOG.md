@@ -2,6 +2,8 @@
 
 **Vanaf 14 dec 2026: tip-Reels** (make_tip_reel.py + tips/<slug>.json): hook + 3 tips uit de blog + volg-afsluiter, ~13 sec. Kolom 'Effect' = 'tip-reel'. Reden: de zoom-Reels kregen wel weergaven maar gemiddeld maar 1-5 sec kijktijd, 0 saves en geen nieuwe volgers.
 
+**Vanaf 28 dec 2026: kortere tip-Reels (~9 sec)**, hook direct vanaf beeld 1, groter en hoger; beste tip eerst. Week 28 dec - 3 jan: 'net verloofd' (1 jan) en lampionnen (verlichting) eerder dan 28 dagen herhaald.
+
 Bijgehouden door de wekelijkse taak "Wekelijks Instagram: 7 Reels automatisch maken en inplannen in Buffer".
 Nieuwe weken bovenaan. Gebruik dit om te zien welke pins/onderwerpen al als Reel gebruikt zijn,
 welk effect laatst is gebruikt (effectvolgorde: inzoomen, omhoog, uitzoomen, infaden, steeds doorlopend)
@@ -9,6 +11,13 @@ en welke muziek. Een thema (bijv. bruidstaart, trouwjurk, ringen, houten borden)
 
 | Datum | Pin (hook_nr) | Reel-bestand | Bloglink | Effect | Muziek |
 |---|---|---|---|---|---|
+| 2027-01-03 | 99 | lampionnen-tip.mp4 | /decoratie-verlichting/lampionnen-bruiloft | tip-reel | paulyudin-wedding-wedding-music-574002 |
+| 2027-01-02 | 31 | decoratie-buiten-tip.mp4 | /decoratie-tips/bruiloft-decoratie-buiten | tip-reel | nastelbom-wedding-wedding-music-636006 |
+| 2027-01-01 | 67 | net-verloofd-tip.mp4 | /diy/net-verloofd-bruiloft-plannen | tip-reel | paulyudin-wedding-485932 |
+| 2026-12-31 | 26 | budget-bruidstaart-tip.mp4 | /diy/budget-bruidstaart | tip-reel | atlasaudio-wedding-636767 |
+| 2026-12-30 | 96 | save-the-date-tip.mp4 | /diy/save-the-date-zelf-maken | tip-reel | nastelbom-wedding-638573 |
+| 2026-12-29 | 29 | bruiloft-financieren-tip.mp4 | /diy/bruiloft-financieren | tip-reel | andriig-wedding-wedding-music-604061 |
+| 2026-12-28 | 11 | bruidslingerie-tip.mp4 | /bruidskleding/bruidslingerie-dit-ondergoed-draag-je-onder-je-trouwjurk | tip-reel | the_mountain-wedding-522480 |
 | 2026-12-27 | 27 | diy-decoratie-tip.mp4 | /decoratie-tips/diy-bruiloft-decoratie | tip-reel | atlasaudio-wedding-ceremony-632766 |
 | 2026-12-26 | 40 | goedkope-trouwjurk-tip.mp4 | /bruidskleding/goedkope-trouwjurk-tips | tip-reel | paulyudin-wedding-wedding-music-574002 |
 | 2026-12-25 | 38 | goedkope-trouwringen-tip.mp4 | /trouwringen/goedkope-trouwringen-tips | tip-reel | nastelbom-wedding-wedding-music-636006 |

@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-10-27_11.png",
+  "label": "Bruidslingerie",
+  "hook": "Welke bh past onder je trouwjurk?",
+  "hook_sub": "Ook bij een open rug.",
+  "tips": [
+    {
+      "t": "Een plak-bh vanaf €6,88.",
+      "s": "Onzichtbaar en herbruikbaar."
+    },
+    {
+      "t": "Kies hem pas ná de jurk.",
+      "s": "Dan weet je welke rug en hals je hebt."
+    },
+    {
+      "t": "Draag hem een dag proef.",
+      "s": "Zo weet je of hij echt lekker zit."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip.",
+  "eind_sub": "Alle 5 opties: link in bio.",
+  "muziek": "music/the_mountain-wedding-522480.mp3"
+}

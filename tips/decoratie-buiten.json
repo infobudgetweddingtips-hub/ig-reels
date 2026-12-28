@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_31.png",
+  "label": "Buiten trouwen",
+  "hook": "Buiten trouwen? Zo wordt het sfeervol.",
+  "hook_sub": "Met een klein budget.",
+  "tips": [
+    {
+      "t": "Lichtslingers tussen de bomen.",
+      "s": "Kies warm licht en waterdicht."
+    },
+    {
+      "t": "Maak zelf een bloemenboog.",
+      "s": "Kunstbloemen kun je later doorverkopen."
+    },
+    {
+      "t": "Zorg voor een plan B.",
+      "s": "Een partytent of een overkapping."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip.",
+  "eind_sub": "Alle 12 ideeën: link in bio.",
+  "muziek": "music/nastelbom-wedding-wedding-music-636006.mp3"
+}

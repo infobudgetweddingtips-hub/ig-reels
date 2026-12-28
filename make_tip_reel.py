@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-make_tip_reel.py — "Bespaartip"-Reel (1080x1920, ~12 sec) met de tips IN de video.
+make_tip_reel.py — "Bespaartip"-Reel (1080x1920, ~9 sec) met de tips IN de video.
 
 Opbouw (zelfde huisstijl als de pins):
   - bovenaan de foto (uit de pin) met een langzame zoom
@@ -54,12 +54,13 @@ def main():
     # foto = bovenste deel van de pin (zonder tekstvlak)
     foto = pin.crop((0, int(ph * 0.10), pw, int(ph * 0.56)))
     PH = 1180  # hoogte fotogebied
+    HOOK_P = 900  # tijdens de hook begint het tekstvlak hoger
     sc = max(W / foto.width, PH / foto.height) * 1.12
     foto = foto.resize((int(foto.width * sc), int(foto.height * sc)), Image.LANCZOS)
 
-    segs = [("hook", spec["hook"], spec.get("hook_sub", ""), 2.4)]
-    for t in spec["tips"]: segs.append(("tip", t["t"], t.get("s", ""), 2.6))
-    segs.append(("eind", spec["eind"], spec.get("eind_sub", ""), 2.6))
+    segs = [("hook", spec["hook"], spec.get("hook_sub", ""), 1.8)]
+    for t in spec["tips"]: segs.append(("tip", t["t"], t.get("s", ""), 2.0))
+    segs.append(("eind", spec["eind"], spec.get("eind_sub", ""), 1.6))
     total = sum(s[3] for s in segs)
     n_tips = len(spec["tips"])
 
@@ -68,7 +69,7 @@ def main():
     for y in range(260): grad.putpixel((0, y), int(255 * ease(y / 259)))
     grad = grad.resize((W, 260))
     f_label = F("Lato-Bold.ttf", 30)
-    f_big = serif(86); f_mid = serif(72); f_sub = F("Lato-Regular.ttf", 44)
+    f_hook = serif(112, 700); f_big = serif(80); f_mid = serif(72); f_sub = F("Lato-Regular.ttf", 44)
     f_handle = F("Lato-Bold.ttf", 34); f_site = F("Lato-Regular.ttf", 28); f_num = F("Lato-Bold.ttf", 30)
 
     with tempfile.TemporaryDirectory() as tmp:
@@ -82,7 +83,11 @@ def main():
             crop = foto.crop((ox, oy, ox + fw, oy + fh)).resize((W, PH), Image.BILINEAR)
             fr = Image.new("RGB", (W, H), bg)
             fr.paste(crop, (0, 0))
-            fr.paste(Image.new("RGB", (W, 260), bg), (0, PH - 260), grad)
+            # tijdens de hook staat het tekstvlak hoger; daarna schuift het omlaag
+            hook_d = segs[0][3]
+            P = int(HOOK_P + (PH - HOOK_P) * ease((t - hook_d + 0.2) / 0.4))
+            fr.paste(Image.new("RGB", (W, 260), bg), (0, P - 260), grad)
+            fr.paste(bg, (0, P, W, H))
             d = ImageDraw.Draw(fr)
             # label-pil (binnen het 3:4-rastervlak)
             lt = spec.get("label", "BUDGET BRUILOFT").upper()
@@ -96,14 +101,15 @@ def main():
                 acc_t += s[3]
             kind, titel, sub, dur = segs[k]
             lt_ = t - acc_t
-            a = min(1.0, lt_ / 0.35) * (1.0 if (k == len(segs) - 1 or lt_ < dur - 0.3) else max(0.0, (dur - lt_) / 0.3))
-            dy = int(24 * (1 - ease(lt_ / 0.4)))
+            # de hook staat er vanaf beeld 1 volledig (geen infaden)
+            a = (1.0 if kind == "hook" else min(1.0, lt_ / 0.2)) * (1.0 if (k == len(segs) - 1 or lt_ < dur - 0.15) else max(0.0, (dur - lt_) / 0.15))
+            dy = 0 if kind == "hook" else int(24 * (1 - ease(lt_ / 0.3)))
             layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
             col = lambda c: c + (int(255 * a),)
-            font = f_big if kind != "tip" else f_mid
+            font = {"hook": f_hook, "tip": f_mid}.get(kind, f_big)
             tl = wrap(ld, titel, font, W - 160); sl = wrap(ld, sub, f_sub, W - 160) if sub else []
             blok = 40 + (56 if kind == "tip" else 0) + len(tl) * int(font.size * 1.18) + 14 + len(sl) * 54
-            y = min(1150, 1590 - blok) + dy   # nooit over de bolletjes (y=1622)
+            y = min(HOOK_P - 20 if kind == "hook" else 1150, 1590 - blok) + dy   # nooit over de bolletjes (y=1622)
             ld.rectangle((80, y, 140, y + 5), fill=col(acc)); y += 40
             if kind == "tip":
                 ld.text((80, y), f"TIP {k} VAN {n_tips}", font=f_num, fill=col(acc)); y += 56

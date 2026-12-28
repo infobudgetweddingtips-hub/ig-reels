@@ -1,0 +1,23 @@
+{
+  "pin": "/home/claude/pinterest-automation/posted/pin_2026-11-22_29.png",
+  "label": "Budget",
+  "hook": "Zo betaal je je bruiloft zonder lening.",
+  "hook_sub": "Met één simpele rekensom.",
+  "tips": [
+    {
+      "t": "Budget gedeeld door maanden.",
+      "s": "Dat leg je elke maand opzij."
+    },
+    {
+      "t": "Te hoog bedrag per maand?",
+      "s": "Schuif de datum op of nodig minder uit."
+    },
+    {
+      "t": "Reken niet op cadeaugeld.",
+      "s": "Je weet vooraf niet wat je krijgt."
+    }
+  ],
+  "eind": "Volg voor elke dag een bespaartip.",
+  "eind_sub": "Meer spaartips: link in bio.",
+  "muziek": "music/andriig-wedding-wedding-music-604061.mp3"
+}
